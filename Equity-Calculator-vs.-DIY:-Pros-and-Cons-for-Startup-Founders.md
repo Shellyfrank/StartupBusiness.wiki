@@ -34,7 +34,7 @@ In the above formula, the calculation seems easy as the figures are simple. Howe
 
 A startup equity calculator is a tool through which you can evaluate a startup’s equity. It can be used to negotiate with investors or venture capitalists and can help set employee compensation. 
 
-### **Pros of a startup equity calculator:**
+### **Pros of a Startup Equity Calculator:**
 
 1. **Clarity**
 
